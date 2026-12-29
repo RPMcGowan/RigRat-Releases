@@ -1,15 +1,15 @@
 {
-  "schemaVersion": 1,
-  "latestVersion": "1.0.0-r37",
-  "minRecommendedVersion": "1.0.0-r37",
-  "releaseUrl": "https://github.com/RPMcGowan/RigRat-Releases/releases/tag/v1.0.0-r37",
-  "releaseNotes": "Clock-synced Stage Deck cues, big-screen Stage Sync disconnect alert, true 1:1 multi-take Mini-DAW Collab mirror, louder click, and peer version mismatch alerts.",
-  "motdId": "2026-12-29-initial",
-  "motdMessage": "",
-  "downloads": {
-    "windows_exe_url": "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r37/RigRat.exe",
-    "windows_exe_sha256": "3d58304d0c527b78324a9ea517684b17a594c74ddc2aeaa95a5c3356a387df85",
-    "linux_appimage_url": "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r37/RigRat-1.0.0-Linux-x64.AppImage",
-    "linux_appimage_sha256": "defb784fef028812325a5541af3bdbc60f98c5b5aa36a993f916e794641b1daa"
-  }
+    "schemaVersion":  1,
+    "latestVersion":  "1.0.0-r38",
+    "minRecommendedVersion":  "1.0.0-r38",
+    "releaseUrl":  "https://github.com/RPMcGowan/RigRat-Releases/releases/tag/v1.0.0-r38",
+    "releaseNotes":  "Removed Band Sync Folder UI, added disconnected PC name to Stage Sync warning, fixed Omarchy Linux playback CPU slowdown, added Direct Export to DAW (DRAG + REAPER 1-click), and added MOTD / SHA-256 self-updater.",
+    "motdId":  "2026-12-29-1.0.0-r38",
+    "motdMessage":  "",
+    "downloads":  {
+                      "windows_exe_url":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r38/RigRat.exe",
+                      "windows_exe_sha256":  "abc2819cfe84c13626becf0f980e3558684bfa6272b585335fbdbe9f27d57399",
+                      "linux_appimage_url":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r38/RigRat-1.0.0-Linux-x64.AppImage",
+                      "linux_appimage_sha256":  "3b4dc09850cdd3ae0364fbe521dc80b2e7c22d0b0d44a580a63502b9d65a264c"
+                  }
 }
