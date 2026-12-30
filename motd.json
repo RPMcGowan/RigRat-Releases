@@ -1,11 +1,11 @@
 {
     "schemaVersion":  1,
-    "latestVersion":  "1.0.0-r40",
-    "minRecommendedVersion":  "1.0.0-r40",
-    "releaseUrl":  "https://github.com/RPMcGowan/RigRat-Releases/releases/tag/v1.0.0-r40",
-    "releaseNotes":  "Fixed Linux PipeWire-JACK real-time priority inversion (0 background workers on Linux), cut Multi-Track playhead UI repaint pixels by 20x, hardened REAPER VST3 1-click export bridge, and added Windows + Linux VST3 zip downloads to GitHub Releases.",
-    "motdId":  "2026-12-29-1.0.0-r40",
-    "motdMessage":  "RigRat 1.0.0-r40 is live! Includes major Linux/Omarchy audio \u0026 CPU fixes, hardened REAPER VST3 bridge, and Windows + Linux VST3 downloads on GitHub Releases.",
+    "latestVersion":  "1.0.0-r41",
+    "minRecommendedVersion":  "1.0.0-r41",
+    "releaseUrl":  "https://github.com/RPMcGowan/RigRat-Releases/releases/tag/v1.0.0-r41",
+    "releaseNotes":  "Fixed Multi-Track Mini-DAW 1-click -\u003e REAPER button layout, added live Checking / Up to date feedback for Check for Updates in DAW and Standalone, paused 15s background autosave during active playback, and set default Linux PipeWire quantum to 256/48000 for stutter-free playback.",
+    "motdId":  "2026-12-29-1.0.0-r41",
+    "motdMessage":  "RigRat 1.0.0-r41 is live! Fixed Multi-Track -\u003e REAPER button, improved Check for Updates status feedback in DAW \u0026 Standalone, and eliminated Linux playback autosave/PipeWire stutters.",
     "motds":  [
                   {
                       "id":  "tip-bounds",
@@ -34,9 +34,9 @@
                   }
               ],
     "downloads":  {
-                      "windows_exe_url":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r40/RigRat.exe",
-                      "windows_exe_sha256":  "b9c43e30673d7f36257ddf08e6c38814f3b31953a9ea94b9484bc08443052bca",
-                      "linux_appimage_url":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r40/RigRat-1.0.0-Linux-x64.AppImage",
-                      "linux_appimage_sha256":  "5f032f3e306974a9044ad408cc7a6611be6c318043d837018dfa074e1fc56f1f"
+                      "windows_exe_url":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r41/RigRat.exe",
+                      "windows_exe_sha256":  "37f09c54464ad54df79321f9c8ec5ac1d4f34a03ca495ff142a484b5b18ce35d",
+                      "linux_appimage_url":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r41/RigRat-1.0.0-Linux-x64.AppImage",
+                      "linux_appimage_sha256":  "7c1a635192412d6539bc6eaad6aa806bb729692ef415acd031812941e6f59a29"
                   }
 }
