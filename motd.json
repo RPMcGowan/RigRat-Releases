@@ -1,15 +1,42 @@
 {
     "schemaVersion":  1,
-    "latestVersion":  "1.0.0-r38",
-    "minRecommendedVersion":  "1.0.0-r38",
-    "releaseUrl":  "https://github.com/RPMcGowan/RigRat-Releases/releases/tag/v1.0.0-r38",
-    "releaseNotes":  "Removed Band Sync Folder UI, added disconnected PC name to Stage Sync warning, fixed Omarchy Linux playback CPU slowdown, added Direct Export to DAW (DRAG + REAPER 1-click), and added MOTD / SHA-256 self-updater.",
-    "motdId":  "2026-12-29-1.0.0-r38",
-    "motdMessage":  "",
+    "latestVersion":  "1.0.0-r39",
+    "minRecommendedVersion":  "1.0.0-r39",
+    "releaseUrl":  "https://github.com/RPMcGowan/RigRat-Releases/releases/tag/v1.0.0-r39",
+    "releaseNotes":  "Fixed Linux audio worker 100% CPU spin via C++20 futex sleep, fixed REAPER VST3 1-click -\u003e REAPER GUID detection, and added Read MOTD \u0026 Pro Tips viewer.",
+    "motdId":  "2026-12-29-1.0.0-r39",
+    "motdMessage":  "New in 1.0.0-r39: Linux/Omarchy CPU fix (0% idle audio workers), REAPER 1-click -\u003e REAPER export fix, and Read MOTD Pro Tips! Click READ MOTD for quick tips.",
+    "motds":  [
+                  {
+                      "id":  "tip-bounds",
+                      "title":  "Mini-DAW Loop Bounds \u0026 Stacked Takes",
+                      "message":  "Drag Track 1\u0027s cyan [ and gold ] handles in the Multi-Track Recorder to set the master loop window for all tracks underneath. Turn LOOP on while recording to stack Take 1, Take 2, Take 3 continuously without stopping."
+                  },
+                  {
+                      "id":  "tip-daw-export",
+                      "title":  "Direct Export to Any DAW (+ 1-Click REAPER)",
+                      "message":  "Click-drag any DRAG or DRAG STEMS button straight onto REAPER, Ableton, Cubase, or Logic for sample-aligned 24-bit WAV stems. Inside REAPER VST3, click -\u003e REAPER to create named tracks at the edit cursor in one click."
+                  },
+                  {
+                      "id":  "tip-stage-sync",
+                      "title":  "Multi-Laptop Stage Sync",
+                      "message":  "Host a Leader in Menu -\u003e Band \u0026 Collab -\u003e Stage Link and share the room invite with bandmates. Everyone runs their own independent rig while Stage Deck scene cues switch every laptop on the exact same beat."
+                  },
+                  {
+                      "id":  "tip-collab",
+                      "title":  "Online Band Collab Jam Rooms",
+                      "message":  "Open a RAT-XXX Collab Room to co-edit boards, stream live audio, share DI Loops, and mirror Multi-Track takes 1:1. Assign each Hardware Audio In to a bandmate so nobody\u0027s interface channels clash."
+                  },
+                  {
+                      "id":  "tip-live-stage",
+                      "title":  "Live Mode \u0026 Stage View (F11)",
+                      "message":  "Press F11 for giant high-contrast scene names on stage. Toggle Live in the top bar on older laptops to disable heavy canvas animations while keeping audio and the Chromatic Tuner fully active."
+                  }
+              ],
     "downloads":  {
-                      "windows_exe_url":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r38/RigRat.exe",
-                      "windows_exe_sha256":  "abc2819cfe84c13626becf0f980e3558684bfa6272b585335fbdbe9f27d57399",
-                      "linux_appimage_url":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r38/RigRat-1.0.0-Linux-x64.AppImage",
-                      "linux_appimage_sha256":  "3b4dc09850cdd3ae0364fbe521dc80b2e7c22d0b0d44a580a63502b9d65a264c"
+                      "windows_exe_url":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r39/RigRat.exe",
+                      "windows_exe_sha256":  "0b078a2dcf69f3756cc3b0a6e1aa19e75cc0c9a4b79367596842f436e6e0c1e7",
+                      "linux_appimage_url":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r39/RigRat-1.0.0-Linux-x64.AppImage",
+                      "linux_appimage_sha256":  "f2307d9cfbbcbdf6a4524ebcaefcf5d9baa38c5917568189d995e518d6493a15"
                   }
 }
