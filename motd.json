@@ -1,11 +1,11 @@
 {
     "schemaVersion":  1,
-    "latestVersion":  "1.0.0-r43",
-    "minRecommendedVersion":  "1.0.0-r43",
-    "releaseUrl":  "https://github.com/RPMcGowan/RigRat-Releases/releases/tag/v1.0.0-r43",
-    "releaseNotes":  "Replaced Linux temp shell-script updater with direct atomic POSIX rename + double-fork setsid relaunch (zero leftover .new files, guaranteed binary replacement before relaunch).",
-    "motdId":  "2026-12-29-1.0.0-r43",
-    "motdMessage":  "RigRat 1.0.0-r43 is live! Linux 1-click self-updater now uses atomic POSIX rename + detached setsid relaunch for clean in-place AppImage replacement.",
+    "latestVersion":  "1.0.0-r44",
+    "minRecommendedVersion":  "1.0.0-r44",
+    "releaseUrl":  "https://github.com/RPMcGowan/RigRat-Releases/releases/tag/v1.0.0-r44",
+    "releaseNotes":  "Trimmed APPIMAGE env path and bumped to 1.0.0-r44 to verify atomic Linux 1-click self-update (r43 -\u003e r44).",
+    "motdId":  "2026-12-29-1.0.0-r44",
+    "motdMessage":  "RigRat 1.0.0-r44 is live! Click UPDATE NOW on 1.0.0-r43 to verify atomic in-place AppImage self-update.",
     "motds":  [
                   {
                       "id":  "tip-bounds",
@@ -34,9 +34,9 @@
                   }
               ],
     "downloads":  {
-                      "windows_exe_url":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r43/RigRat.exe",
-                      "windows_exe_sha256":  "b306027a76f3b16568b4e79c3feee3e30096567f3c026a7c88ad61d5f68c58cf",
-                      "linux_appimage_url":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r43/RigRat-1.0.0-Linux-x64.AppImage",
-                      "linux_appimage_sha256":  "c379b91e400cd9960a6a8ffc2ee581813016e3947b85a2e980ff98f5839f1089"
+                      "windows_exe_url":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r44/RigRat.exe",
+                      "windows_exe_sha256":  "f3e8958e2680a6b3e77a2e5deadb52340a5aa1227ad0e54a4ea9846d63edba65",
+                      "linux_appimage_url":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r44/RigRat-1.0.0-Linux-x64.AppImage",
+                      "linux_appimage_sha256":  "71976b3feb28c9a9ff16e845fbde908a65617f9919e1b3e56299b9ebdaafe5e3"
                   }
 }
