@@ -1,11 +1,11 @@
 {
     "schemaVersion":  1,
-    "latestVersion":  "1.0.0-r44",
-    "minRecommendedVersion":  "1.0.0-r44",
-    "releaseUrl":  "https://github.com/RPMcGowan/RigRat-Releases/releases/tag/v1.0.0-r44",
-    "releaseNotes":  "Trimmed APPIMAGE env path and bumped to 1.0.0-r44 to verify atomic Linux 1-click self-update (r43 -\u003e r44).",
-    "motdId":  "2026-12-29-1.0.0-r44",
-    "motdMessage":  "RigRat 1.0.0-r44 is live! Click UPDATE NOW on 1.0.0-r43 to verify atomic in-place AppImage self-update.",
+    "latestVersion":  "1.0.0-r45",
+    "minRecommendedVersion":  "1.0.0-r45",
+    "releaseUrl":  "https://github.com/RPMcGowan/RigRat-Releases/releases/tag/v1.0.0-r45",
+    "releaseNotes":  "## What\u0027s New in RigRat 1.0.0-r45\n\n- **Virtual Instruments \u0026 Keyboard Support:** Play your favorite VST3 synths, organs, pianos, and drums right inside RigRat! Instruments sort into their own **VST3 Instruments** sidebar folder, wire to **MIDI In** automatically the moment you drop them on the Patch Bay, and work with the new built-in **Virtual MIDI Keyboard** (Menu -\u003e Virtual MIDI Keyboard...) and **MIDI Split / Key Zone** utility.\n- **RigRat Expansion Packs:** Install optional effect packs in one click via Menu -\u003e Install RigRat Pack.... Installed packs appear in their own sidebar category with live, ready-to-tweak hardware controls right on your board. Grab **Layer 53 Pack 1** from the [Packs folder](https://github.com/RPMcGowan/RigRat-Releases/tree/main/Packs)!\n- **Updated About Window:** Added creator credits along with full built-in EULA and third-party license tabs.",
+    "motdId":  "2026-12-30-1.0.0-r45",
+    "motdMessage":  "RigRat 1.0.0-r45 is here! Now with Virtual Instruments (VSTi), a built-in Virtual MIDI Keyboard, MIDI Split / Key Zone, and 1-click RigRat Expansion Packs (including Layer 53 Pack 1).",
     "motds":  [
                   {
                       "id":  "tip-bounds",
@@ -31,12 +31,22 @@
                       "id":  "tip-live-stage",
                       "title":  "Live Mode \u0026 Stage View (F11)",
                       "message":  "Press F11 for giant high-contrast scene names on stage. Toggle Live in the top bar on older laptops to disable heavy canvas animations while keeping audio and the Chromatic Tuner fully active."
+                  },
+                  {
+                      "id":  "tip-vsti-keys",
+                      "title":  "Virtual Instruments \u0026 Built-In MIDI Keyboard",
+                      "message":  "Drag any VST3 synth, organ, piano, or drum plugin from the VST3 Instruments folder onto the Patch Bay and RigRat wires MIDI In automatically. Open Menu -\u003e Virtual MIDI Keyboard... to play right from your computer keys, or drop MIDI Split / Key Zone to split one keyboard across multiple instruments."
+                  },
+                  {
+                      "id":  "tip-packs",
+                      "title":  "Optional RigRat Expansion Packs",
+                      "message":  "Download optional effect packs (like Layer 53 Pack 1) and install them in one click via Menu -\u003e Install RigRat Pack... Installed packs get their own sidebar category with live, ready-to-tweak hardware controls right on your board."
                   }
               ],
     "downloads":  {
-                      "windows_exe_url":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r44/RigRat.exe",
-                      "windows_exe_sha256":  "f3e8958e2680a6b3e77a2e5deadb52340a5aa1227ad0e54a4ea9846d63edba65",
-                      "linux_appimage_url":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r44/RigRat-1.0.0-Linux-x64.AppImage",
-                      "linux_appimage_sha256":  "71976b3feb28c9a9ff16e845fbde908a65617f9919e1b3e56299b9ebdaafe5e3"
+                      "windows_exe_url":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r45/RigRat.exe",
+                      "windows_exe_sha256":  "9907ec52922203ac28b236ac4bae76e4d6ecfd4dea38a25b13940e5812e0d999",
+                      "linux_appimage_url":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r45/RigRat-1.0.0-Linux-x64.AppImage",
+                      "linux_appimage_sha256":  "abf3c406f3757624f99f2cb8e387d27532f9efeb86a308c856c1518396f64c0f"
                   }
 }
