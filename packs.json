@@ -1,0 +1,29 @@
+{
+  "catalogVersion": 1,
+  "packs": [
+    {
+      "id": "layer53_pack1",
+      "name": "Layer 53 - Pack 1",
+      "version": "1.0.0",
+      "category": "Layer 53",
+      "accent": "#9e2d28",
+      "tagline": "Six free experimental stompboxes built by RigRat Audio.",
+      "description": "Warm magnetic-tape Gnome Blood, cosmic Fourth Dimensional Angel Dust, funky Cootie Cheese, infinite barberpole Flox, cross-coupled Gummy Bear Glitter, and extreme wavefolding Skroinch.",
+      "plugins": [
+        "Gnome Blood",
+        "Fourth Dimensional Angel Dust",
+        "Cootie Cheese",
+        "Flox",
+        "Gummy Bear Glitter",
+        "Skroinch"
+      ],
+      "windowsUrl": "https://github.com/RPMcGowan/RigRat-Releases/releases/download/packs-layer53-v1.0.0/Layer53-Pack1-Windows-x64.zip",
+      "windowsSha256": "71500f55b32863152ebc1f8bd0a9947fa707f51f7e7a7fe6374dbb5d2d00b3da",
+      "windowsSizeMb": 12.7,
+      "linuxUrl": "https://github.com/RPMcGowan/RigRat-Releases/releases/download/packs-layer53-v1.0.0/Layer53-Pack1-Linux-x64.zip",
+      "linuxSha256": "983fbc7013d2b469736ca3237bb8c292dc04947c708cc0002f736e8c866bd982",
+      "linuxSizeMb": 31.6,
+      "infoUrl": "https://rpmcgowan.github.io/RigRat/layer53.html"
+    }
+  ]
+}
