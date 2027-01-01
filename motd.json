@@ -1,52 +1,62 @@
 {
-    "schemaVersion":  1,
-    "latestVersion":  "1.0.0-r45",
-    "minRecommendedVersion":  "1.0.0-r45",
-    "releaseUrl":  "https://github.com/RPMcGowan/RigRat-Releases/releases/tag/v1.0.0-r45",
-    "releaseNotes":  "## What\u0027s New in RigRat 1.0.0-r45\n\n- **Virtual Instruments \u0026 Keyboard Support:** Play your favorite VST3 synths, organs, pianos, and drums right inside RigRat! Instruments sort into their own **VST3 Instruments** sidebar folder, wire to **MIDI In** automatically the moment you drop them on the Patch Bay, and work with the new built-in **Virtual MIDI Keyboard** (Menu -\u003e Virtual MIDI Keyboard...) and **MIDI Split / Key Zone** utility.\n- **RigRat Expansion Packs:** Install optional effect packs in one click via Menu -\u003e Install RigRat Pack.... Installed packs appear in their own sidebar category with live, ready-to-tweak hardware controls right on your board. Grab **Layer 53 Pack 1** from the [Packs folder](https://github.com/RPMcGowan/RigRat-Releases/tree/main/Packs)!\n- **Updated About Window:** Added creator credits along with full built-in EULA and third-party license tabs.",
-    "motdId":  "2026-12-30-1.0.0-r45",
-    "motdMessage":  "RigRat 1.0.0-r45 is here! Now with Virtual Instruments (VSTi), a built-in Virtual MIDI Keyboard, MIDI Split / Key Zone, and 1-click RigRat Expansion Packs (including Layer 53 Pack 1).",
-    "motds":  [
-                  {
-                      "id":  "tip-bounds",
-                      "title":  "Mini-DAW Loop Bounds \u0026 Stacked Takes",
-                      "message":  "Drag Track 1\u0027s cyan [ and gold ] handles in the Multi-Track Recorder to set the master loop window for all tracks underneath. Turn LOOP on while recording to stack Take 1, Take 2, Take 3 continuously without stopping."
-                  },
-                  {
-                      "id":  "tip-daw-export",
-                      "title":  "Direct Export to Any DAW (+ 1-Click REAPER)",
-                      "message":  "Click-drag any DRAG or DRAG STEMS button straight onto REAPER, Ableton, Cubase, or Logic for sample-aligned 24-bit WAV stems. Inside REAPER VST3, click -\u003e REAPER to create named tracks at the edit cursor in one click."
-                  },
-                  {
-                      "id":  "tip-stage-sync",
-                      "title":  "Multi-Laptop Stage Sync",
-                      "message":  "Host a Leader in Menu -\u003e Band \u0026 Collab -\u003e Stage Link and share the room invite with bandmates. Everyone runs their own independent rig while Stage Deck scene cues switch every laptop on the exact same beat."
-                  },
-                  {
-                      "id":  "tip-collab",
-                      "title":  "Online Band Collab Jam Rooms",
-                      "message":  "Open a RAT-XXX Collab Room to co-edit boards, stream live audio, share DI Loops, and mirror Multi-Track takes 1:1. Assign each Hardware Audio In to a bandmate so nobody\u0027s interface channels clash."
-                  },
-                  {
-                      "id":  "tip-live-stage",
-                      "title":  "Live Mode \u0026 Stage View (F11)",
-                      "message":  "Press F11 for giant high-contrast scene names on stage. Toggle Live in the top bar on older laptops to disable heavy canvas animations while keeping audio and the Chromatic Tuner fully active."
-                  },
-                  {
-                      "id":  "tip-vsti-keys",
-                      "title":  "Virtual Instruments \u0026 Built-In MIDI Keyboard",
-                      "message":  "Drag any VST3 synth, organ, piano, or drum plugin from the VST3 Instruments folder onto the Patch Bay and RigRat wires MIDI In automatically. Open Menu -\u003e Virtual MIDI Keyboard... to play right from your computer keys, or drop MIDI Split / Key Zone to split one keyboard across multiple instruments."
-                  },
-                  {
-                      "id":  "tip-packs",
-                      "title":  "Optional RigRat Expansion Packs",
-                      "message":  "Download optional effect packs (like Layer 53 Pack 1) and install them in one click via Menu -\u003e Install RigRat Pack... Installed packs get their own sidebar category with live, ready-to-tweak hardware controls right on your board."
-                  }
-              ],
-    "downloads":  {
-                      "windows_exe_url":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r45/RigRat.exe",
-                      "windows_exe_sha256":  "9907ec52922203ac28b236ac4bae76e4d6ecfd4dea38a25b13940e5812e0d999",
-                      "linux_appimage_url":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r45/RigRat-1.0.0-Linux-x64.AppImage",
-                      "linux_appimage_sha256":  "abf3c406f3757624f99f2cb8e387d27532f9efeb86a308c856c1518396f64c0f"
-                  }
+    "schemaVersion": 1,
+    "latestVersion": "1.0.0-r46",
+    "minRecommendedVersion": "1.0.0-r46",
+    "releaseUrl": "https://github.com/RPMcGowan/RigRat-Releases/releases/tag/v1.0.0-r46",
+    "releaseNotes": "## What's New in RigRat 1.0.0-r46\n\n- **15 New Built-In Amps, Pedals & Effects:** Albion 30 Chime, Obsidian Tight 100, Tube Power Stage, Blacktop Distortion, 10-Band Graphic EQ, Funk Envelope Filter, Auto-Swell Volume (with Release control), Anvil Bass DI, Luthier Acoustic Rescue, Warble Pitch Vibrato, Bell Ring Modulator, Diatonic Harmonizer, Dusty Lo-Fi Tape, Glitch Grain Delay, and Gated / Reverse Reverb.\n- **8-Knob Scene-Aware Macro Controller:** Bind multiple amp and pedal controls to one macro knob or MIDI expression pedal, and switch between Global or Per-Scene morphing so one pedal can act as a wah on Scene 1 and a reverb/delay boost on Scene 2.\n- **12 Curated Factory Rigs:** Dialed-in guitar and bass rigs built right into the Rig Library so you can plug in and start playing in seconds.\n- **Right-Click Cable & Pedal Workflow:** Right-click any cable to splice gear in, mute, solo, flip phase 180 deg, pin draggable brass cable clips, or set custom cable colors. Right-click any amp or pedal and choose Delete & Bridge Wires to remove it without breaking your chain.\n- **In-App Expansion Pack Browser:** Open Menu -> Get RigRat Packs... to browse, install, update, or uninstall free RigRat packs (starting with Layer 53 Pack 1) right inside RigRat.\n- **True USB Portable Mode:** Export a complete self-contained RigRat copy onto a flash drive via Menu -> Export Portable USB Copy... so your rigs, cabs, and settings travel with you.\n- **Support & Fixes:** Added a Support RigRat tab to the About window and fixed a crash when quick-adding built-in gear onto empty Patch Bay space.",
+    "motdId": "2027-01-01-1.0.0-r46",
+    "motdMessage": "RigRat 1.0.0-r46 is live! Adds 15 new built-in amps & pedals, 12 curated Factory Rigs, an 8-knob Scene-Aware Macro Controller, draggable cable clips & right-click cable tools, an in-app Expansion Pack Browser, and USB Portable Mode.",
+    "motds": [
+        {
+            "id": "tip-macros",
+            "title": "8-Knob Scene-Aware Macro Controller",
+            "message": "Drop a Macro Controller onto the Patch Bay and click + Learn Knob to bind multiple amp and pedal knobs to one dial or MIDI expression pedal. Switch any knob to PER-SCENE so the same pedal can be a wah on Scene 1 and a lead boost + delay swell on Scene 2."
+        },
+        {
+            "id": "tip-cables-usb",
+            "title": "Cable Clips, Phase Flip & USB Portable Mode",
+            "message": "Right-click any patch cable to splice gear in, mute, solo, flip phase 180 deg, pin draggable brass cable clips, or color-code your routing. Right-click any module for Delete & Bridge Wires, or run Menu -> Export Portable USB Copy... to carry your entire rig on a flash drive."
+        },
+        {
+            "id": "tip-packs",
+            "title": "In-App RigRat Expansion Packs",
+            "message": "Open Menu -> Get RigRat Packs... to install free official packs like Layer 53 Pack 1 directly inside RigRat. Installed packs appear in their own sidebar category with live, ready-to-tweak hardware controls right on your board."
+        },
+        {
+            "id": "tip-bounds",
+            "title": "Mini-DAW Loop Bounds & Stacked Takes",
+            "message": "Drag Track 1's cyan [ and gold ] handles in the Multi-Track Recorder to set the master loop window for all tracks underneath. Turn LOOP on while recording to stack Take 1, Take 2, Take 3 continuously without stopping."
+        },
+        {
+            "id": "tip-daw-export",
+            "title": "Direct Export to Any DAW (+ 1-Click REAPER)",
+            "message": "Click-drag any DRAG or DRAG STEMS button straight onto your DAW for sample-aligned 24-bit WAV stems. Inside REAPER VST3, click -> REAPER to create named tracks at the edit cursor in one click."
+        },
+        {
+            "id": "tip-stage-sync",
+            "title": "Multi-Laptop Stage Sync",
+            "message": "Host a Leader in Menu -> Band & Collab -> Stage Link and share the room invite with bandmates. Everyone runs their own independent rig while Stage Deck scene cues switch every laptop on the exact same beat."
+        },
+        {
+            "id": "tip-collab",
+            "title": "Online Band Collab Jam Rooms",
+            "message": "Open a RAT-XXX Collab Room to co-edit boards, stream live audio, share DI Loops, and mirror Multi-Track takes 1:1. Assign each Hardware Audio In to a bandmate so nobody's interface channels clash."
+        },
+        {
+            "id": "tip-live-stage",
+            "title": "Live Mode & Stage View (F11)",
+            "message": "Press F11 for giant high-contrast scene names on stage. Toggle Live in the top bar on older laptops to disable heavy canvas animations while keeping audio and the Chromatic Tuner fully active."
+        },
+        {
+            "id": "tip-vsti-keys",
+            "title": "Virtual Instruments & Built-In MIDI Keyboard",
+            "message": "Drag any VST3 synth, organ, piano, or drum plugin from the VST3 Instruments folder onto the Patch Bay and RigRat wires MIDI In automatically. Open Menu -> Virtual MIDI Keyboard... to play right from your computer keys, or drop MIDI Split / Key Zone to split one keyboard across multiple instruments."
+        }
+    ],
+    "downloads": {
+        "windows_exe_url": "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r46/RigRat.exe",
+        "windows_exe_sha256": "edb73e65fef273ef4461e95fae73b32af252bdf3c448d17a5e7603997260beab",
+        "linux_appimage_url": "https://github.com/RPMcGowan/RigRat-Releases/releases/download/v1.0.0-r46/RigRat-1.0.0-Linux-x64.AppImage",
+        "linux_appimage_sha256": "44ff1590781a9ce881838298b6e3b4d4802f1224faf4ea653596045ac16f6e36"
+    }
 }
