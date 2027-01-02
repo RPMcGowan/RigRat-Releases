@@ -1,29 +1,135 @@
 {
-  "catalogVersion": 1,
-  "packs": [
-    {
-      "id": "layer53_pack1",
-      "name": "Layer 53 - Pack 1",
-      "version": "1.0.0",
-      "category": "Layer 53",
-      "accent": "#9e2d28",
-      "tagline": "Six free experimental stompboxes built by RigRat Audio.",
-      "description": "Warm magnetic-tape Gnome Blood, cosmic Fourth Dimensional Angel Dust, funky Cootie Cheese, infinite barberpole Flox, cross-coupled Gummy Bear Glitter, and extreme wavefolding Skroinch.",
-      "plugins": [
-        "Gnome Blood",
-        "Fourth Dimensional Angel Dust",
-        "Cootie Cheese",
-        "Flox",
-        "Gummy Bear Glitter",
-        "Skroinch"
-      ],
-      "windowsUrl": "https://github.com/RPMcGowan/RigRat-Releases/releases/download/packs-layer53-v1.0.0/Layer53-Pack1-Windows-x64.zip",
-      "windowsSha256": "71500f55b32863152ebc1f8bd0a9947fa707f51f7e7a7fe6374dbb5d2d00b3da",
-      "windowsSizeMb": 12.7,
-      "linuxUrl": "https://github.com/RPMcGowan/RigRat-Releases/releases/download/packs-layer53-v1.0.0/Layer53-Pack1-Linux-x64.zip",
-      "linuxSha256": "983fbc7013d2b469736ca3237bb8c292dc04947c708cc0002f736e8c866bd982",
-      "linuxSizeMb": 31.6,
-      "infoUrl": "https://rpmcgowan.github.io/RigRat/layer53.html"
-    }
-  ]
+    "catalogVersion":  1,
+    "packs":  [
+                  {
+                      "id":  "layer53_pack1",
+                      "name":  "Layer 53 - Pack 1",
+                      "version":  "1.0.0",
+                      "category":  "Layer 53",
+                      "accent":  "#9e2d28",
+                      "tagline":  "Six free experimental stompboxes built by RigRat Audio.",
+                      "description":  "Warm magnetic-tape Gnome Blood, cosmic Fourth Dimensional Angel Dust, funky Cootie Cheese, infinite barberpole Flox, cross-coupled Gummy Bear Glitter, and extreme wavefolding Skroinch.",
+                      "plugins":  [
+                                      "Gnome Blood",
+                                      "Fourth Dimensional Angel Dust",
+                                      "Cootie Cheese",
+                                      "Flox",
+                                      "Gummy Bear Glitter",
+                                      "Skroinch"
+                                  ],
+                      "windowsUrl":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/packs-layer53-v1.0.0/Layer53-Pack1-Windows-x64.zip",
+                      "windowsSha256":  "71500f55b32863152ebc1f8bd0a9947fa707f51f7e7a7fe6374dbb5d2d00b3da",
+                      "windowsSizeMb":  12.7,
+                      "linuxUrl":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/packs-layer53-v1.0.0/Layer53-Pack1-Linux-x64.zip",
+                      "linuxSha256":  "983fbc7013d2b469736ca3237bb8c292dc04947c708cc0002f736e8c866bd982",
+                      "linuxSizeMb":  31.6,
+                      "infoUrl":  "https://rpmcgowan.github.io/RigRat/layer53.html"
+                  },
+                  {
+                      "id":  "layer53_pack2",
+                      "name":  "Layer 53 - Pack 2",
+                      "version":  "1.0.0",
+                      "category":  "Layer 53",
+                      "accent":  "#9e2d28",
+                      "tagline":  "Ten experimental cross-coupled stompboxes built by RigRat Audio.",
+                      "description":  "Frostglass spectral freeze, Scrapyard Ring chaotic bit-mangler, Horsehair Swell bowed-string sustainer, Chopper Grain stutter slicer, plus 6 cross-coupled bizarre pedals: Swamp Milk, Teeth Grinder, Soggy Trombone, Static Moth, Bologna Slap, and Possessed Ceiling Fan.",
+                      "plugins":  [
+                                      "Frostglass",
+                                      "Scrapyard Ring",
+                                      "Horsehair Swell",
+                                      "Chopper Grain",
+                                      "Swamp Milk",
+                                      "Teeth Grinder",
+                                      "Soggy Trombone",
+                                      "Static Moth",
+                                      "Bologna Slap",
+                                      "Possessed Ceiling Fan"
+                                  ],
+                      "windowsUrl":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/packs-layer53-pack2-v1.0.0/Layer53-Pack2-Windows-x64.zip",
+                      "windowsSha256":  "ee3aa80874eda05770e8a3976485a19c0fdb5145ef295c22685e01615b76e0f5",
+                      "windowsSizeMb":  22.3,
+                      "linuxUrl":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/packs-layer53-pack2-v1.0.0/Layer53-Pack2-Linux-x64.zip",
+                      "linuxSha256":  "95a28db932249411d6c0c3b6312225c86d1d053e72415c8f87d1d33a365df048",
+                      "linuxSizeMb":  51.9,
+                      "infoUrl":  "https://rpmcgowan.github.io/RigRat/layer53.html"
+                  },
+                  {
+                      "id":  "keys_synth_pack1",
+                      "name":  "Keys \u0026 Synth - Pack 1",
+                      "version":  "1.0.0",
+                      "category":  "Keys \u0026 Synth",
+                      "accent":  "#2d7d8a",
+                      "tagline":  "Eight zero-sample VST3 virtual instruments (with Toy Piano \u0026 Modular Synth).",
+                      "description":  "Toy Piano, Tine Electric 73, Tonewheel 9 Organ, Patchwork Modular with External FX Send/Return loop, Solstice Strings, Funk Clav 60, Glass FM Keys, and Sub-Zero Mono Bass. Auto-wires MIDI In inside RigRat and works in any VST3 DAW.",
+                      "plugins":  [
+                                      "Toy Piano",
+                                      "Tine Electric 73",
+                                      "Tonewheel 9 Organ",
+                                      "Patchwork Modular",
+                                      "Solstice Strings",
+                                      "Funk Clav 60",
+                                      "Glass FM Keys",
+                                      "Sub-Zero Mono Bass"
+                                  ],
+                      "windowsUrl":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/packs-keyssynth-v1.0.0/KeysSynth-Pack1-Windows-x64.zip",
+                      "windowsSha256":  "24288c2c71c1b1afc8a435ed5db892aefb1ad1dcef6067048b2d91e2162e084a",
+                      "windowsSizeMb":  17.6,
+                      "linuxUrl":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/packs-keyssynth-v1.0.0/KeysSynth-Pack1-Linux-x64.zip",
+                      "linuxSha256":  "87afa54da216f36c9748678e15c2ffd32b3dfbc8b27a7239e3e78327386fbdc7",
+                      "linuxSizeMb":  47.6,
+                      "infoUrl":  "https://rpmcgowan.github.io/RigRat/"
+                  },
+                  {
+                      "id":  "mixing_mastering_pack1",
+                      "name":  "Mixing \u0026 Mastering - Pack 1",
+                      "version":  "1.0.0",
+                      "category":  "Mixing \u0026 Mastering",
+                      "accent":  "#c89b44",
+                      "tagline":  "Nine classic studio mixing, mastering, and metering VST3 plugins.",
+                      "description":  "RigScope Pro (FFT/Scope/LUFS/Phase), TriBand Dynamics, Ironclad Limiter, Pulse Tube Mastering EQ, VCA Mix Bus Glue, Opto 2A Tube Leveler, FET 76 Fast Limiter, WideField MS Tape Console, and Snap Transient Shaper.",
+                      "plugins":  [
+                                      "RigScope Pro",
+                                      "TriBand Dynamics",
+                                      "Ironclad Limiter",
+                                      "Pulse Tube Mastering EQ",
+                                      "VCA Mix Bus Glue",
+                                      "Opto 2A Tube Leveler",
+                                      "FET 76 Fast Limiter",
+                                      "WideField MS Tape Console",
+                                      "Snap Transient Shaper"
+                                  ],
+                      "windowsUrl":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/packs-mixmaster-v1.0.0/MixingMastering-Pack1-Windows-x64.zip",
+                      "windowsSha256":  "ea257f831ce691f9ef7c7147eacc3b5153d90bca4b87bd418d9abb983eb1bb58",
+                      "windowsSizeMb":  18.2,
+                      "linuxUrl":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/packs-mixmaster-v1.0.0/MixingMastering-Pack1-Linux-x64.zip",
+                      "linuxSha256":  "0052bd3f426f6c2fa6ab20c7786f0abd75e2b72f26121f35aaa9b31e5da5e95b",
+                      "linuxSizeMb":  45.8,
+                      "infoUrl":  "https://rpmcgowan.github.io/RigRat/"
+                  },
+                  {
+                      "id":  "vocal_stage_pack1",
+                      "name":  "Vocal \u0026 Stage - Pack 1",
+                      "version":  "1.0.0",
+                      "category":  "Vocal \u0026 Stage",
+                      "accent":  "#9b59b6",
+                      "tagline":  "Seven low-latency live vocal and stage performance VST3 plugins.",
+                      "description":  "PitchLock Live pitch corrector, ChoirDouble Pro doubler/harmonizer, StageShield 6-band anti-feedback auto-notch, SilkAir De-Esser \u0026 Air Exciter, LevelRide automatic vocal rider, Bullhorn megaphone/radio throw, and VelvetEcho ducking delay \u0026 plate.",
+                      "plugins":  [
+                                      "PitchLock Live",
+                                      "ChoirDouble Pro",
+                                      "StageShield Feedback",
+                                      "SilkAir De-Esser",
+                                      "LevelRide Vocal",
+                                      "Bullhorn Throw",
+                                      "VelvetEcho Throw"
+                                  ],
+                      "windowsUrl":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/packs-vocalstage-v1.0.0/VocalStage-Pack1-Windows-x64.zip",
+                      "windowsSha256":  "9eafc8489f75f87ccf28a6a128a9137832fee1c387284d83c5ad5d935e02d049",
+                      "windowsSizeMb":  14.2,
+                      "linuxUrl":  "https://github.com/RPMcGowan/RigRat-Releases/releases/download/packs-vocalstage-v1.0.0/VocalStage-Pack1-Linux-x64.zip",
+                      "linuxSha256":  "f2ccec51945cf2b6d1fbec074e723caa1df53bdf6b1f85a0255608c3c5867e43",
+                      "linuxSizeMb":  35.8,
+                      "infoUrl":  "https://rpmcgowan.github.io/RigRat/"
+                  }
+              ]
 }
